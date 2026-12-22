@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas Tree Made Entirely of Code</title>
+<meta name="description" content="A Christmas tree drawn with code, blinking operators and falling symbols.">
+<style>
+body{margin:0;background:#060e1e;overflow:hidden}
+canvas{display:block;width:100vw;height:100dvh}
+nav{position:fixed;right:2%;top:2%;display:flex;gap:6px}
+button{color:#9fffd6;border:1px solid #388377;border-radius:8px;background:#0a2331;padding:9px 12px;font:13px Menlo,monospace;cursor:pointer}
+button:hover,button:focus-visible{background:#154338}
+[hidden],:fullscreen nav{display:none}
+:fullscreen{cursor:none;background:#060e1e}
+@media(max-aspect-ratio: 1/1){nav{top:auto;bottom:2%;right:50%;transform:translateX(50%);white-space:nowrap}}
+</style>
+</head>
+<body>
+<canvas role="img" aria-label="A glowing Christmas tree built from code, with binary trees and falling symbols."></canvas>
+<nav aria-label="Animation controls">
+<button id="pause">Pause</button>
+<button id="snow">Snow on</button>
+<button id="full">Full screen</button>
+</nav>
+<script>/* SCRIPT */</script>
+</body>
+</html>
